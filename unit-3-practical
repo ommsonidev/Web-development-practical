@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Card</title>
+<style>
+body{font-family:Arial;background:#eef2ff;display:flex;justify-content:center;padding:40px}
+.card{background:white;width:300px;padding:20px;margin:20px;border:2px solid #4f46e5;border-radius:15px;text-align:center;transition:.3s}
+.card:hover{transform:scale(1.05);box-shadow:0 10px 20px gray}
+img{width:120px;height:120px;border-radius:50%;border:3px solid #4f46e5}
+h2{color:#4f46e5}
+@media(max-width:500px){.card{width:90%}}
+</style>
+</head>
+<body>
+<div class="card">
+<img src="photo.jpg" alt="Omraj Photo">
+<h2>Omraj</h2>
+<p>oms592669@gmail.com</p>
+<p>Course: Web Development</p>
+<p>Rungta International Skills University</p>
+</div>
+</body>
+</html>
