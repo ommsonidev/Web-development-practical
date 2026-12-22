@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculator</title>
+<style>
+body{font-family:Arial;background:#fff7ed;text-align:center;padding:40px}
+h1{color:#ea580c}
+input{padding:10px;margin:5px;width:150px}
+button{background:#ea580c;color:white;padding:10px 20px;margin:5px;border:none;border-radius:5px;font-size:18px}
+#result{color:#333}
+</style>
+</head>
+<body>
+<h1>Simple Calculator</h1>
+<input type="number" id="a" placeholder="First Number">
+<input type="number" id="b" placeholder="Second Number"><br>
+<button id="add">+</button>
+<button id="sub">-</button>
+<button id="mul">*</button>
+<button id="div">/</button>
+<h3 id="result">Result:</h3>
+<script>
+function val(){return [Number(document.getElementById('a').value),Number(document.getElementById('b').value)]}
+function show(r){document.getElementById('result').innerText='Result: '+r}
+document.getElementById('add').addEventListener('click',()=>{let[a,b]=val();show(a+b)});
+document.getElementById('sub').addEventListener('click',()=>{let[a,b]=val();show(a-b)});
+document.getElementById('mul').addEventListener('click',()=>{let[a,b]=val();show(a*b)});
+document.getElementById('div').addEventListener('click',()=>{let[a,b]=val();b==0?show('Cannot divide by zero'):show(a/b)});
+</script>
+</body>
+</html>
